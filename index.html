@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Mars Angelo Ladia - Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Orbitron:wght@700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<!-- Glowing Particle Background -->
+<canvas id="particle-bg" style="position:fixed;top:0;left:0;width:100vw;height:100vh;z-index:0;pointer-events:none;"></canvas>
+<!-- Planets/galaxy bg -->
+<canvas id="galaxy-bg" style="position:fixed;top:0;left:0;width:100vw;height:100vh;z-index:0;pointer-events:none;"></canvas>
+<header>
+  <div class="logo">Mars Angelo Ladia</div>
+  <nav>
+    <a href="#home" class="nav-link">Home</a>
+    <a href="#about" class="nav-link">About</a>
+    <a href="#skills" class="nav-link">Skills</a>
+    <a href="#projects" class="nav-link">Projects</a>
+    <a href="#gallery" class="nav-link">Gallery</a>
+    <a href="#contact" class="nav-link">Contact</a>
+  </nav>
+</header>
+
+<section class="hero section" id="home" aria-label="Introduction">
+  <img src="img/mars.jpg" alt="Mars Angelo Ladia" loading="lazy" />
+  <h1>Mars Angelo Ladia</h1>
+  <p>BS Information Technology graduate specializing in web and mobile development. Driven by innovation, detail, and a passion for building impactful digital experiences.</p>
+  <a href="resume/mars-angelo-resume.pdf" class="btn-primary" download>Download Resume</a>
+</section>
+
+<section id="about" class="section" aria-label="About Me">
+  <h2 class="section-title">About Me</h2>
+  <p class="about-text">
+    I am a graduate of Pangasinan State University, majoring in Web and Mobile Development. My expertise spans modern programming languages, frameworks, and design tools. I thrive in dynamic environments and am committed to continuous learning and professional growth.
+  </p>
+</section>
+
+<section id="skills" class="section" aria-label="Skills">
+  <h2 class="section-title">Skills</h2>
+  <div class="skills">
+    <div class="skill-category">
+      <h3>Programming Languages</h3>
+      <ul class="skill-list">
+        <li><i class="fa-brands fa-cuttlefish"></i> C++</li>
+        <li><i class="fa-brands fa-java"></i> Java</li>
+        <li><i class="fa-brands fa-php"></i> PHP</li>
+        <li><i class="fa-brands fa-js"></i> JavaScript</li>
+        <li><i class="fa-brands fa-python"></i> Python</li>
+        <li><i class="fa-solid fa-code"></i> C#</li>
+      </ul>
+    </div>
+    <div class="skill-category">
+      <h3>Frameworks & Libraries</h3>
+      <ul class="skill-list">
+        <li><i class="fa-brands fa-laravel"></i> Laravel</li>
+        <li><i class="fa-brands fa-react"></i> React.js</li>
+        <li><i class="fa-brands fa-bootstrap"></i> Bootstrap</li>
+        <li><i class="fa-brands fa-microsoft"></i> .NET Core</li>
+        <li><i class="fa-brands fa-node-js"></i> Node.js & Express</li>
+      </ul>
+    </div>
+    <div class="skill-category">
+      <h3>Databases</h3>
+      <ul class="skill-list">
+        <li><i class="fa-solid fa-database"></i> MySQL</li>
+        <li><i class="fa-solid fa-server"></i> SQL Server (SSMS)</li>
+      </ul>
+    </div>
+    <div class="skill-category">
+      <h3>CMS Platforms</h3>
+      <ul class="skill-list">
+      <li><i class="fa-brands fa-wordpress"></i> WordPress</li>
+      <li><i class="fa-brands fa-shopify"></i> Shopify</li>
+      <li><i class="fa-solid fa-globe"></i> Wix</li>
+      </ul>
+    </div>
+    <div class="skill-category">
+      <h3>Other Tools</h3>
+      <ul class="skill-list">
+      <li><i class="fa-solid fa-palette"></i> Canva</li>
+      <li><i class="fa-solid fa-pen-nib"></i> Adobe Illustrator</li>
+      <li><i class="fa-solid fa-image"></i> Photoshop</li>
+      <li><i class="fa-solid fa-file-word"></i> Microsoft Office</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="projects" class="section" aria-label="Projects">
+  <h2 class="section-title">Projects</h2>
+  <div class="skills">
+    <div class="skill-category">
+      <h3>Attendance Monitoring System</h3>
+      <ul class="skill-list">
+        <li>PHP, MySQL, Bootstrap</li>
+        <li>Facial recognition, email notifications, attendance reports</li>
+      </ul>
+    </div>
+    <div class="skill-category">
+      <h3>Business Intelligence Platform</h3>
+      <ul class="skill-list">
+        <li>Laravel, MySQL, Chart.js</li>
+        <li>Analytics dashboard, task scheduling, data visualization</li>
+      </ul>
+    </div>
+    <div class="skill-category">
+      <h3>Portfolio Website</h3>
+      <ul class="skill-list">
+        <li>HTML5, CSS3, Bootstrap 5</li>
+        <li>Responsive design, project highlights, achievements</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- Gallery Section -->
+<section id="gallery" class="section" aria-label="Gallery">
+  <h2 class="section-title">Certificates & Awards</h2>
+  <div class="gallery-flex">
+    <a href="https://www.coursera.org/account/accomplishments/verify/1CN3Y7QNRSFS" target="_blank">
+      <div class="gallery-card">
+        <img src="img/Coursera-1CN3Y7QNRSFS.png" alt="Certificate 1">
+        <div>Cybersecurity Compliance Framework, Standards & Regulations</div>
+      </div>
+    </a>
+    <a href="https://www.coursera.org/account/accomplishments/verify/O3T8Q2EISM4I" target="_blank">
+      <div class="gallery-card">
+        <img src="img/Coursera-O3T8Q2EISM4I.png" alt="Award 1">
+        <div>Introduction to Cybersecurity Tools & Cyberattacks</div>
+      </div>
+    </a>
+    <a href="https://www.coursera.org/account/accomplishments/verify/YOKT2LEO8X4J" target="_blank">
+      <div class="gallery-card">
+        <img src="img/Coursera-YOKT2LEO8X4J.png" alt="Project Screenshot">
+        <div>Cybersecurity Foundations for Risk Management</div>
+      </div>
+    </a>
+    <!-- Add more images as needed -->
+  </div>
+</section>
+
+<section id="contact" class="section" aria-label="Contact">
+  <h2 class="section-title">Contact</h2>
+  <div class="contact-flex">
+    <div class="contact-card">
+      <h3>Email Me</h3>
+      <form action="mailto:marsangeloladia@gmail.com" method="POST" enctype="text/plain" class="contact-form">
+        <input type="text" name="name" placeholder="Your Name" required>
+        <input type="email" name="email" placeholder="Your Email" required>
+        <textarea name="message" placeholder="Your Message" rows="3" required></textarea>
+        <button type="submit" class="btn-primary">Send Email</button>
+      </form>
+    </div>
+    <div class="contact-card">
+      <h3>Contact Info</h3>
+      <ul class="contact-list">
+        <li><i class="fa-solid fa-envelope"></i>
+          <a href="mailto:marsangeloladia@gmail.com">marsangeloladia@gmail.com</a>
+        </li>
+        <li><i class="fa-solid fa-phone"></i>
+          <a href="tel:09123985187">0912 398 5187</a>
+        </li>
+      </ul>
+      <h3 style="margin-top:1.5em;">Social Links</h3>
+      <ul class="contact-list">
+        <li><i class="fa-brands fa-facebook"></i>
+          <a href="https://www.facebook.com/MarsLadia" target="_blank">Facebook</a>
+        </li>
+        <li><i class="fa-brands fa-linkedin"></i>
+          <a href="https://www.linkedin.com/in/mars-angelo-ladia-8862a2155" target="_blank">LinkedIn</a>
+        </li>
+        <li><i class="fa-brands fa-github"></i>
+          <a href="https://github.com/marsladia" target="_blank">GitHub</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<button id="chatbot-btn" title="Chat with me!">💬</button>
+<div id="chatbot-window">
+  <div id="chatbot-header">Chat with MarsBot</div>
+  <div id="chatbot-messages"></div>
+  <form id="chatbot-input-area" autocomplete="off">
+    <input id="chatbot-input" type="text" placeholder="Ask me about Mars Angelo Ladia..." autocomplete="off" />
+    <button id="chatbot-send" type="submit" title="Send">➤</button>
+  </form>
+</div>
+
+<footer>
+  &copy; 2025 Mars Angelo Ladia. All rights reserved.
+</footer>
+<div id="rocket-launch-container" style="position:fixed;left:15%;bottom:24px;transform:translateX(-50%);z-index:10000;pointer-events:none;">
+  <button id="rocket-launch-btn" title="Launch Rocket!" style="background:none;border:none;outline:none;cursor:pointer;pointer-events:auto;">
+    <svg id="rocket-svg" width="60" height="120" viewBox="0 0 60 120" style="display:block;">
+      <g>
+        <rect x="25" y="30" width="10" height="54" rx="5" fill="#e0e0e0" stroke="#bdbdbd" stroke-width="2"/>
+        <polygon points="30,10 40,30 20,30" fill="#222" />
+        <rect x="25" y="44" width="10" height="8" rx="2" fill="#e53935"/>
+        <circle cx="30" cy="60" r="5" fill="#fff" stroke="#1976d2" stroke-width="2"/>
+        <text x="30" y="63" text-anchor="middle" font-size="5" font-family="Arial" fill="#1976d2" font-weight="bold">N</text>
+        <polygon points="25,84 15,104 25,104" fill="#bdbdbd" />
+        <polygon points="35,84 45,104 35,104" fill="#bdbdbd" />
+        <ellipse cx="30" cy="104" rx="8" ry="7" fill="#616161"/>
+        <ellipse cx="30" cy="108" rx="4" ry="3" fill="#212121"/>
+        <g id="rocket-flames">
+          <ellipse id="flame1" cx="30" cy="116" rx="7" ry="8" fill="#ffd740" opacity="0.7"/>
+          <ellipse id="flame2" cx="30" cy="122" rx="4" ry="6" fill="#ff9100" opacity="0.5"/>
+        </g>
+      </g>
+    </svg>
+  </button>
+</div>
+<script src="main.js"></script>
+</body>
+</html>
