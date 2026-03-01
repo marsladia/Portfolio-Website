@@ -131,10 +131,10 @@ section {
   max-width: 950px;
   margin: 2.5rem auto;
   padding: 2.5rem 1.5rem;
-  background: rgba(16, 24, 47, 0.85);
+  background: rgba(16, 24, 47, 0.88);
   border-radius: 24px;
   box-shadow: var(--shadow);
-  border: 1.5px solid var(--primary);
+  border: 1.5px solid rgba(25, 118, 210, 0.4);
   opacity: 0;
   transform: translateY(30px);
   transition: opacity 0.8s, transform 0.8s;
@@ -148,7 +148,7 @@ section.visible { opacity: 1; transform: translateY(0); }
   font-family: 'Orbitron', sans-serif;
   font-weight: 700;
   letter-spacing: 0.13em;
-  text-shadow: 0 0 12px var(--primary);
+  text-shadow: 0 0 16px rgba(0, 191, 174, 0.4), 0 0 8px rgba(25, 118, 210, 0.3);
   position: relative;
 }
 #projects .section-title {
@@ -166,12 +166,13 @@ section.visible { opacity: 1; transform: translateY(0); }
 }
 .about-text {
   font-size: 1.18rem;
-  color: #b2ebf2;
+  color: #e0f7fa;
   line-height: 1.8;
   text-align: center;
   max-width: 850px;
   margin: 0 auto;
   font-weight: 500;
+  letter-spacing: 0.3px;
 }
 .skills {
   display: flex;
@@ -191,7 +192,7 @@ section.visible { opacity: 1; transform: translateY(0); }
 /* card container is now slightly smaller to prevent huge images
    and enforce a consistent aspect ratio for each thumbnail */
 .project-card {
-  background: rgba(25, 118, 210, 0.08);
+  background: linear-gradient(135deg, rgba(25, 118, 210, 0.15) 0%, rgba(0, 191, 174, 0.08) 100%);
   border-radius: 14px;
   overflow: hidden;
   box-shadow: var(--shadow);
@@ -201,11 +202,14 @@ section.visible { opacity: 1; transform: translateY(0); }
   max-width: 240px;           /* tighter max width for professionalism */
   display: flex;
   flex-direction: column;
-  transition: transform 0.2s, box-shadow 0.2s;
+  transition: transform 0.2s, box-shadow 0.2s, border-color 0.2s;
+  border: 1.5px solid rgba(0, 191, 174, 0.3);
 }
 .project-card:hover {
   transform: translateY(-4px) scale(1.02);
-  box-shadow: 0 0 32px var(--accent);
+  box-shadow: 0 0 32px var(--accent), 0 8px 24px rgba(25, 118, 210, 0.2);
+  border-color: var(--accent);
+  background: linear-gradient(135deg, rgba(25, 118, 210, 0.25) 0%, rgba(0, 191, 174, 0.15) 100%);
 }
 .project-card img.project-image {
   width: 100%;
@@ -220,21 +224,24 @@ section.visible { opacity: 1; transform: translateY(0); }
   display: flex;
   align-items: center;
   justify-content: center;
+  background: rgba(16, 24, 47, 0.6);
+  border-top: 1px solid rgba(0, 191, 174, 0.2);
 }
 .project-info h3 {
   margin: 0;
   font-size: 1.1rem;
   color: var(--accent);
   text-align: center;
-  font-weight: 600;
+  font-weight: 700;
+  letter-spacing: 0.05em;
 }
 .skill-category {
-  background: rgba(25, 118, 210, 0.08);
+  background: linear-gradient(135deg, rgba(25, 118, 210, 0.12) 0%, rgba(0, 191, 174, 0.06) 100%);
   box-shadow: var(--shadow);
   border-radius: 18px;
   padding: 2rem 2.2rem;
   width: 260px;
-  border: 1.5px solid var(--accent);
+  border: 1.5px solid rgba(0, 191, 174, 0.4);
   position: relative;
   overflow: hidden;
   transition: box-shadow 0.3s, border-color 0.3s;
@@ -260,6 +267,7 @@ section.visible { opacity: 1; transform: translateY(0); }
   font-size: 1.05rem;
   line-height: 1.7;
   padding-left: 0;
+  font-weight: 500;
 }
 .skill-list li {
   margin-bottom: 0.4em;
@@ -283,12 +291,13 @@ section.visible { opacity: 1; transform: translateY(0); }
   justify-content: center;
 }
 #gallery .gallery-card {
-  background: rgba(25, 118, 210, 0.08);
+  background: linear-gradient(135deg, rgba(25, 118, 210, 0.12) 0%, rgba(0, 191, 174, 0.06) 100%);
   border-radius: 14px;
   overflow: hidden;
   box-shadow: var(--shadow);
   width: 220px;
-  transition: transform 0.2s;
+  transition: transform 0.2s, box-shadow 0.2s;
+  border: 1px solid rgba(0, 191, 174, 0.3);
 }
 #gallery .gallery-card:hover {
   transform: scale(1.04);
@@ -300,9 +309,11 @@ section.visible { opacity: 1; transform: translateY(0); }
 }
 #gallery .gallery-card div {
   padding: 0.7em 1em;
-  color: #b2ebf2;
+  color: #e0f7fa;
   font-size: 0.98em;
-  background: rgba(16,24,47,0.7);
+  background: rgba(16, 24, 47, 0.85);
+  border-top: 1px solid rgba(0, 191, 174, 0.3);
+  font-weight: 500;
 }
 
 /* Contact */
@@ -314,13 +325,13 @@ section.visible { opacity: 1; transform: translateY(0); }
   margin-top: 2rem;
 }
 .contact-card {
-  background: rgba(25, 118, 210, 0.08);
+  background: linear-gradient(135deg, rgba(25, 118, 210, 0.12) 0%, rgba(0, 191, 174, 0.06) 100%);
   box-shadow: var(--shadow);
   border-radius: 18px;
   padding: 2rem 2.2rem;
   min-width: 260px;
   max-width: 340px;
-  border: 1.5px solid var(--accent);
+  border: 1.5px solid rgba(0, 191, 174, 0.4);
   display: flex;
   flex-direction: column;
   align-items: flex-start;
@@ -523,10 +534,6 @@ footer {
   section { padding: 1.5rem 0.5rem; }
   .contact-flex { flex-direction: column; align-items: center; }
   .contact-card { width: 100%; max-width: 400px; }
-  /* smaller project images on medium screens */
-  .project-card img.project-image {
-    height: 140px;
-  }
 }
 
 @media (max-width: 600px) {
@@ -536,7 +543,4 @@ footer {
   .hero { min-height: auto; padding: 2.5rem 0.5rem; }
   .hero h1 { font-size: 1.2rem; }
   .hero img { width: 80px; height: 80px; }
-  .project-card img.project-image {
-    height: 120px;
-  }
 }
