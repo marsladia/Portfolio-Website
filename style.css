@@ -184,10 +184,12 @@ section.visible { opacity: 1; transform: translateY(0); }
 /* Projects section improvements */
 .projects-flex {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
   gap: 1.8rem;
   justify-items: center;
 }
+/* card container is now slightly smaller to prevent huge images
+   and enforce a consistent aspect ratio for each thumbnail */
 .project-card {
   background: rgba(25, 118, 210, 0.08);
   border-radius: 14px;
@@ -196,7 +198,7 @@ section.visible { opacity: 1; transform: translateY(0); }
   text-decoration: none;
   color: inherit;
   width: 100%;
-  max-width: 280px;
+  max-width: 240px;           /* tighter max width for professionalism */
   display: flex;
   flex-direction: column;
   transition: transform 0.2s, box-shadow 0.2s;
@@ -207,7 +209,8 @@ section.visible { opacity: 1; transform: translateY(0); }
 }
 .project-card img.project-image {
   width: 100%;
-  height: 160px;
+  /* remove hard height, use aspect-ratio to keep everything uniform */
+  aspect-ratio: 16/9;
   object-fit: cover;
   display: block;
 }
